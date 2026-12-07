@@ -33,7 +33,7 @@ export default function ContactPage() {
                             </span>
                         </>
                     }
-                    subtitle="Aracınızın durumu ne olursa olsun, uzman ekibimiz size en iyi fiyatı vermek için hazır."
+                    subtitle="Aracınızın durumu ne olursa olsun, uzman ekibimiz size yardımcı olmak için hazır."
                 />
                 <ContactInfo />
                 <FAQAccordion

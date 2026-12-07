@@ -6,13 +6,11 @@ import { getServiceBySlug } from '@/data/services';
 import HeroSection from '@/components/sections/HeroSection';
 import TrustBadgesSection from '@/components/sections/TrustBadgesSection';
 import DamageAssessmentGuide from '@/components/sections/DamageAssessmentGuide';
-import PriceExamplesShowcase from '@/components/sections/PriceExamplesShowcase';
 import VehicleTypesAccepted from '@/components/sections/VehicleTypesAccepted';
 import ServiceScenariosGrid from '@/components/sections/ServiceScenariosGrid';
 import WhyChooseUs from '@/components/sections/WhyChooseUs';
 import FourStepsProcess from '@/components/sections/FourStepsProcess';
 import PaymentMethodsShowcase from '@/components/sections/PaymentMethodsShowcase';
-import TestimonialsEnhanced from '@/components/sections/TestimonialsEnhanced';
 import GuaranteePromises from '@/components/sections/GuaranteePromises';
 import FAQAccordion from '@/components/sections/FAQAccordion';
 import CTASection from '@/components/sections/CTASection';
@@ -64,8 +62,6 @@ export default function HurdaAracPage() {
         {/* 3. SERVICE-SPECIFIC: What Damage Types We Accept */}
         <DamageAssessmentGuide serviceType="hurda" />
 
-        {/* 4. SERVICE-SPECIFIC: Real Price Examples */}
-        <PriceExamplesShowcase serviceType="hurda" />
 
         {/* 5. Vehicle Types Accepted */}
         <VehicleTypesAccepted serviceType="hurda" />
@@ -93,8 +89,6 @@ export default function HurdaAracPage() {
         {/* 9. Payment Methods & Options */}
         <PaymentMethodsShowcase />
 
-        {/* 10. Social Proof with Photos & Ratings */}
-        <TestimonialsEnhanced />
 
         {/* 11. Our Guarantees - Reduces Objections */}
         <GuaranteePromises />

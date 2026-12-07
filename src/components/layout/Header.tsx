@@ -18,7 +18,7 @@ export default function Header() {
         <div className="container flex justify-between items-center text-sm">
           <div className="flex items-center gap-4">
             <span className="flex items-center gap-1"><FaBolt className="text-yellow-400" /> 7/24 Hızlı Destek</span>
-            <span className="hidden md:flex items-center gap-1"><FaCheckCircle className="text-green-400" /> %100 Güvenli İşlem</span>
+            <span className="hidden md:flex items-center gap-1"><FaCheckCircle className="text-green-400" /> Noter Üzerinden İşlem</span>
           </div>
           <a
             href={formatPhoneHref(siteConfig.phone)}

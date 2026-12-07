@@ -89,14 +89,14 @@ export default function PopupDialog() {
                         {/* Description */}
                         <p className="text-gray-300 mb-4 md:mb-8 text-xs md:text-base leading-relaxed">
                             Hasarlı, kazalı veya pert aracınız için{' '}
-                            <span className="text-accent font-semibold">en yüksek fiyat teklifini</span>{' '}
+                            <span className="text-accent font-semibold">ücretsiz ekspertiz ve teklifi</span>{' '}
                             hemen alın!
                         </p>
 
                         {/* Trust Badge */}
                         <div className="flex items-center justify-center gap-2 mb-4 md:mb-8 text-gray-400 text-xs md:text-sm">
                             <FaHandshake className="text-primary" />
-                            <span>15+ Yıllık Tecrübe • 5000+ Mutlu Müşteri</span>
+                            <span>15+ Yıllık Tecrübe • Ücretsiz Ekspertiz</span>
                         </div>
 
                         {/* CTA Buttons */}

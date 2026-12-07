@@ -6,12 +6,10 @@ import FloatingButtons from '@/components/layout/FloatingButtons';
 import { getCityBySlug, getAllCities } from '@/data/cities';
 import HeroSection from '@/components/sections/HeroSection';
 import TrustBadgesSection from '@/components/sections/TrustBadgesSection';
-import LocalStatsShowcase from '@/components/sections/LocalStatsShowcase';
 import DistrictBadges from '@/components/sections/DistrictBadges';
 import ServicesGridColored from '@/components/sections/ServicesGridColored';
 import WhyChooseUs from '@/components/sections/WhyChooseUs';
 import UrgencyBanner from '@/components/sections/UrgencyBanner';
-import TestimonialsEnhanced from '@/components/sections/TestimonialsEnhanced';
 import GuaranteePromises from '@/components/sections/GuaranteePromises';
 import FAQAccordion from '@/components/sections/FAQAccordion';
 import CTASection from '@/components/sections/CTASection';
@@ -80,15 +78,7 @@ export default function CityPage({ params }: { params: { city: string } }) {
         {/* 2. Trust Badges */}
         <TrustBadgesSection />
 
-        {/* 3. CITY-SPECIFIC: Local Statistics */}
-        {/* Shows vehicles purchased, money paid, response time in THIS CITY */}
-        <LocalStatsShowcase
-          citySlug={params.city}
-          cityName={city.name}
-        />
-
-        {/* 4. CITY-SPECIFIC: District Coverage Map */}
-        {/* Visual representation of which districts we serve */}
+                {/* Visual representation of which districts we serve */}
         <DistrictBadges citySlug={params.city} />
 
         {/* 5. Services We Offer in This City */}
@@ -104,9 +94,6 @@ export default function CityPage({ params }: { params: { city: string } }) {
         {/* 7. Create Urgency */}
         <UrgencyBanner />
 
-        {/* 8. CITY-SPECIFIC: Local Testimonials */}
-        {/* Filter testimonials to show only from this city */}
-        <TestimonialsEnhanced />
 
         {/* 9. Our Guarantees */}
         <GuaranteePromises />

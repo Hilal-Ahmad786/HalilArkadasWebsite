@@ -4,8 +4,8 @@ import { FaTrophy, FaBolt, FaCheckCircle, FaSmile, FaMoneyBillWave, FaTruck, FaF
 
 export const siteConfig: SiteConfig = {
   name: 'Kazalı Araç Alım Satım',
-  description: 'Türkiye\'nin en güvenilir hasarlı, kazalı, pert ve hurda araç alım platformu. 30 dakikada teklif, anında nakit ödeme.',
-  tagline: 'Aracınızı En Yüksek Fiyata Satın Alıyoruz',
+  description: 'Türkiye genelinde hasarlı, kazalı, pert ve hurda araç alımı. 30 dakikada teklif, anında nakit ödeme.',
+  tagline: 'Hasarlı, Kazalı, Pert ve Hurda Aracınızı Satın Alıyoruz',
 
   // Contact Information (Replace with real numbers)
   phone: '+905525677164',
@@ -38,13 +38,13 @@ export const stats = [
     icon: <FaBolt />,
   },
   {
-    value: '%100',
-    label: 'Güvenli İşlem',
+    value: '30 dk',
+    label: 'Ön Teklif',
     icon: <FaCheckCircle />,
   },
   {
-    value: '5000+',
-    label: 'Mutlu Müşteri',
+    value: 'Ücretsiz',
+    label: 'Ekspertiz',
     icon: <FaSmile />,
   },
 ];
@@ -58,8 +58,8 @@ export const homeFeatures = [
   },
   {
     icon: <FaMoneyBillWave />,
-    title: 'En Yüksek Fiyat',
-    description: 'Piyasanın en iyi fiyatlarını garanti ediyoruz.',
+    title: 'Şeffaf Teklif',
+    description: 'Teklif aracın durumuna ve ekspertiz bulgularına dayanır.',
   },
   {
     icon: <FaTruck />,

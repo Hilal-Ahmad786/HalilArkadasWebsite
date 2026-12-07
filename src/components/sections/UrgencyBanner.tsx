@@ -42,7 +42,7 @@ export default function UrgencyBanner() {
 
   const features = [
     { icon: <FaCheck />, text: 'Ücretsiz ekspertiz ve değerlendirme' },
-    { icon: <FaCheck />, text: 'Piyasa üstü fiyat garantisi' },
+    { icon: <FaCheck />, text: 'Fotoğrafla 30 dakikada ön teklif' },
     { icon: <FaCheck />, text: 'Aynı gün noter ve ödeme' },
     { icon: <FaCheck />, text: 'Ücretsiz çekici hizmeti' },
   ];
@@ -154,24 +154,10 @@ export default function UrgencyBanner() {
           {/* Trust Indicators */}
           <div className="flex flex-wrap justify-center gap-6 text-center">
             <div className="flex items-center gap-2">
-              <span className="text-2xl text-yellow-400"><FaStar /></span>
-              <div>
-                <div className="text-xl font-black">4.9/5.0</div>
-                <div className="text-xs text-white/70">15K+ Yorum</div>
-              </div>
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="text-2xl text-yellow-400"><FaTrophy /></span>
-              <div>
-                <div className="text-xl font-black">15K+</div>
-                <div className="text-xs text-white/70">Araç Aldık</div>
-              </div>
-            </div>
-            <div className="flex items-center gap-2">
               <span className="text-2xl text-green-400"><FaCheckCircle /></span>
               <div>
                 <div className="text-xl font-black">SSL Güvenli</div>
-                <div className="text-xs text-white/70">%100 Uyumlu</div>
+                <div className="text-xs text-white/70">Güvenli bağlantı</div>
               </div>
             </div>
           </div>

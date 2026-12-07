@@ -18,8 +18,8 @@ const defaultReasons = [
     iconBg: 'bg-green-100',
     iconColor: 'text-green-600',
     borderColor: 'border-l-green-500',
-    title: 'En Yüksek Fiyat',
-    description: 'Piyasanın en iyi teklifini garantiliyoruz',
+    title: 'Şeffaf Teklif',
+    description: 'Teklif aracın durumuna ve ekspertiz bulgularına dayanır',
   },
   {
     id: 3,
@@ -54,8 +54,8 @@ const defaultReasons = [
     iconBg: 'bg-orange-100',
     iconColor: 'text-orange-600',
     borderColor: 'border-l-orange-500',
-    title: '20+ Yıl Tecrübe',
-    description: '100.000+ mutlu müşteri',
+    title: '15+ Yıl Tecrübe',
+    description: 'Hasarlı araç alım-satımında',
   },
 ];
 
@@ -134,7 +134,7 @@ export default function WhyChooseUs({
           <div className="max-w-3xl mx-auto">
             <div className="inline-block mb-4">
               <span className="badge bg-accent/30 text-white border border-white/30">
-                💎 EN YÜKSEK FİYAT
+                💎 ŞEFFAF TEKLİF
               </span>
             </div>
 
@@ -143,7 +143,7 @@ export default function WhyChooseUs({
             </h3>
 
             <p className="text-xl text-white/90 mb-8">
-              Aracınızı en iyi fiyata satmak için şimdi arayın
+              Aracınız için teklif almak üzere şimdi arayın
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

@@ -24,7 +24,7 @@ export const cities: Record<string, City> = {
     hero: {
       badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaCity className="text-accent-400" /> İSTANBUL ARAÇ ALIM</span>,
       title: 'İSTANBUL\'DA ARACINIZ',
-      titleHighlight: 'EN YÜKSEK FİYATA',
+      titleHighlight: 'HIZLI NAKİT TEKLİFLE',
       subtitle: 'İstanbul\'un tüm ilçelerinde kazalı, hasarlı, pert ve hurda araç alımı. 2 saat içinde ücretsiz ekspertiz.',
     },
 
@@ -48,7 +48,6 @@ export const cities: Record<string, City> = {
         'Adalar', 'Sultanbeyli', 'Zeytinburnu'
       ],
       responseTime: '2 saat içinde',
-      localOffice: 'Şişli Merkez Ofis',
     },
 
     features: [
@@ -64,8 +63,8 @@ export const cities: Record<string, City> = {
       },
       {
         icon: <FaMoneyBillWave />,
-        title: 'İstanbul\'un En İyi Fiyatı',
-        description: 'Şehrin en yüksek araç alım fiyatları.',
+        title: 'Şeffaf Teklif',
+        description: 'Teklif, aracın durumuna ve ekspertiz bulgularına dayanır.',
       },
       {
         icon: <FaTruck />,
@@ -79,38 +78,8 @@ export const cities: Record<string, City> = {
       },
       {
         icon: <FaBuilding />,
-        title: 'Şişli Ofis',
-        description: 'Merkezi ofisimizden tüm şehre ulaşım.',
-      },
-    ],
-
-    testimonials: [
-      {
-        id: 1,
-        name: 'Mehmet K.',
-        location: 'İstanbul',
-        district: 'Kadıköy',
-        rating: 5,
-        text: 'Kadıköy\'de kazalı aracımı aldılar. Çok hızlı ve profesyonel hizmet. Trafikte bile 2 saatte geldiler.',
-        service: 'Kazalı Araç',
-      },
-      {
-        id: 2,
-        name: 'Ayşe D.',
-        location: 'İstanbul',
-        district: 'Beşiktaş',
-        rating: 5,
-        text: 'İstanbul\'da en yüksek fiyatı veren firma. Beşiktaş\'taki hasarlı aracım için harika fiyat aldım.',
-        service: 'Hasarlı Araç',
-      },
-      {
-        id: 3,
-        name: 'Can Y.',
-        location: 'İstanbul',
-        district: 'Ümraniye',
-        rating: 5,
-        text: 'Ümraniye\'den pert aracımı aldılar. Tüm evrakları hallettiler. İstanbul\'da en iyisi.',
-        service: 'Pert Araç',
+        title: 'Yerinde Ekspertiz',
+        description: 'Aracın bulunduğu yerde ücretsiz inceleme planlanır.',
       },
     ],
 
@@ -154,7 +123,7 @@ export const cities: Record<string, City> = {
     hero: {
       badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaLandmark className="text-accent-400" /> ANKARA ARAÇ ALIM</span>,
       title: 'ANKARA\'DA ARACINIZ',
-      titleHighlight: 'EN YÜKSEK FİYATA',
+      titleHighlight: 'HIZLI NAKİT TEKLİFLE',
       subtitle: 'Ankara\'nın tüm ilçelerinde kazalı, hasarlı, pert ve hurda araç alımı. 1 saat içinde ücretsiz ekspertiz.',
     },
 
@@ -174,7 +143,6 @@ export const cities: Record<string, City> = {
         'Beypazarı', 'Nallıhan', 'Ayaş', 'Haymana', 'Şereflikoçhisar',
       ],
       responseTime: '1 saat içinde',
-      localOffice: 'Çankaya Merkez Ofis',
     },
 
     features: [
@@ -190,8 +158,8 @@ export const cities: Record<string, City> = {
       },
       {
         icon: <FaMoneyBillWave />,
-        title: 'Ankara\'nın En İyi Fiyatı',
-        description: 'Başkentin en yüksek araç alım fiyatları.',
+        title: 'Şeffaf Teklif',
+        description: 'Teklif, aracın durumuna ve ekspertiz bulgularına dayanır.',
       },
       {
         icon: <FaTruck />,
@@ -205,38 +173,8 @@ export const cities: Record<string, City> = {
       },
       {
         icon: <FaBuilding />,
-        title: 'Çankaya Ofis',
-        description: 'Merkezi ofisimizden tüm şehre ulaşım.',
-      },
-    ],
-
-    testimonials: [
-      {
-        id: 1,
-        name: 'Ali B.',
-        location: 'Ankara',
-        district: 'Çankaya',
-        rating: 5,
-        text: 'Çankaya\'da kazalı aracım için çok iyi fiyat aldım. Hızlı ve güvenilir hizmet.',
-        service: 'Kazalı Araç',
-      },
-      {
-        id: 2,
-        name: 'Zeynep M.',
-        location: 'Ankara',
-        district: 'Keçiören',
-        rating: 5,
-        text: 'Keçiören\'den hasarlı aracımı aldılar. Ankara\'da en iyisi kesinlikle.',
-        service: 'Hasarlı Araç',
-      },
-      {
-        id: 3,
-        name: 'Hakan T.',
-        location: 'Ankara',
-        district: 'Yenimahalle',
-        rating: 5,
-        text: 'Yenimahalle\'de pert aracımı hızlıca sattım. Tüm işlemler çok profesyoneldi.',
-        service: 'Pert Araç',
+        title: 'Yerinde Ekspertiz',
+        description: 'Aracın bulunduğu yerde ücretsiz inceleme planlanır.',
       },
     ],
 
@@ -280,7 +218,7 @@ export const cities: Record<string, City> = {
     hero: {
       badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaWater className="text-accent-400" /> İZMİR ARAÇ ALIM</span>,
       title: 'İZMİR\'DE ARACINIZ',
-      titleHighlight: 'EN YÜKSEK FİYATA',
+      titleHighlight: 'HIZLI NAKİT TEKLİFLE',
       subtitle: 'İzmir\'in tüm ilçelerinde kazalı, hasarlı, pert ve hurda araç alımı. 1 saat içinde ücretsiz ekspertiz.',
     },
 
@@ -300,7 +238,6 @@ export const cities: Record<string, City> = {
         'Ödemiş', 'Tire', 'Torbalı', 'Kemalpaşa', 'Urla',
       ],
       responseTime: '1 saat içinde',
-      localOffice: 'Karşıyaka Merkez Ofis',
     },
 
     features: [
@@ -316,8 +253,8 @@ export const cities: Record<string, City> = {
       },
       {
         icon: <FaMoneyBillWave />,
-        title: 'İzmir\'in En İyi Fiyatı',
-        description: 'Ege\'nin en yüksek araç alım fiyatları.',
+        title: 'Şeffaf Teklif',
+        description: 'Teklif, aracın durumuna ve ekspertiz bulgularına dayanır.',
       },
       {
         icon: <FaTruck />,
@@ -331,38 +268,8 @@ export const cities: Record<string, City> = {
       },
       {
         icon: <FaBuilding />,
-        title: 'Karşıyaka Ofis',
-        description: 'Merkezi ofisimizden tüm şehre ulaşım.',
-      },
-    ],
-
-    testimonials: [
-      {
-        id: 1,
-        name: 'Serkan A.',
-        location: 'İzmir',
-        district: 'Karşıyaka',
-        rating: 5,
-        text: 'Karşıyaka\'da kazalı aracımı çok iyi fiyata sattım. İzmir\'de en güvenilir firma.',
-        service: 'Kazalı Araç',
-      },
-      {
-        id: 2,
-        name: 'Elif Y.',
-        location: 'İzmir',
-        district: 'Bornova',
-        rating: 5,
-        text: 'Bornova\'dan hasarlı aracımı aldılar. Çok memnun kaldım, herkese tavsiye ederim.',
-        service: 'Hasarlı Araç',
-      },
-      {
-        id: 3,
-        name: 'Murat K.',
-        location: 'İzmir',
-        district: 'Buca',
-        rating: 5,
-        text: 'Buca\'da pert aracım için en yüksek teklifi onlar verdi. İzmir\'de en iyisi.',
-        service: 'Pert Araç',
+        title: 'Yerinde Ekspertiz',
+        description: 'Aracın bulunduğu yerde ücretsiz inceleme planlanır.',
       },
     ],
 
@@ -406,7 +313,7 @@ export const cities: Record<string, City> = {
     hero: {
       badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaMountain className="text-accent-400" /> BURSA ARAÇ ALIM</span>,
       title: 'BURSA\'DA ARACINIZ',
-      titleHighlight: 'EN YÜKSEK FİYATA',
+      titleHighlight: 'HIZLI NAKİT TEKLİFLE',
       subtitle: 'Bursa\'nın tüm ilçelerinde kazalı, hasarlı, pert ve hurda araç alımı. 1 saat içinde ücretsiz ekspertiz.',
     },
 
@@ -425,7 +332,6 @@ export const cities: Record<string, City> = {
         'Orhangazi', 'İznik', 'Yenişehir', 'Büyükorhan', 'Harmancık',
       ],
       responseTime: '1 saat içinde',
-      localOffice: 'Osmangazi Merkez Ofis',
     },
 
     features: [
@@ -441,8 +347,8 @@ export const cities: Record<string, City> = {
       },
       {
         icon: <FaMoneyBillWave />,
-        title: 'Bursa\'nın En İyi Fiyatı',
-        description: 'Şehrin en yüksek araç alım fiyatları.',
+        title: 'Şeffaf Teklif',
+        description: 'Teklif, aracın durumuna ve ekspertiz bulgularına dayanır.',
       },
       {
         icon: <FaTruck />,
@@ -456,38 +362,8 @@ export const cities: Record<string, City> = {
       },
       {
         icon: <FaBuilding />,
-        title: 'Osmangazi Ofis',
-        description: 'Merkezi ofisimizden tüm şehre ulaşım.',
-      },
-    ],
-
-    testimonials: [
-      {
-        id: 1,
-        name: 'Emre D.',
-        location: 'Bursa',
-        district: 'Osmangazi',
-        rating: 5,
-        text: 'Osmangazi\'de kazalı aracımı hızlıca sattım. Bursa\'da en iyi fiyatı verdiler.',
-        service: 'Kazalı Araç',
-      },
-      {
-        id: 2,
-        name: 'Seda K.',
-        location: 'Bursa',
-        district: 'Nilüfer',
-        rating: 5,
-        text: 'Nilüfer\'de hasarlı aracım için çok iyi fiyat aldım. Profesyonel ekip.',
-        service: 'Hasarlı Araç',
-      },
-      {
-        id: 3,
-        name: 'Burak Y.',
-        location: 'Bursa',
-        district: 'Yıldırım',
-        rating: 5,
-        text: 'Yıldırım\'da pert aracımı sattım. Tüm işlemler çok hızlıydı.',
-        service: 'Pert Araç',
+        title: 'Yerinde Ekspertiz',
+        description: 'Aracın bulunduğu yerde ücretsiz inceleme planlanır.',
       },
     ],
 
@@ -527,7 +403,7 @@ export const cities: Record<string, City> = {
     hero: {
       badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaUmbrellaBeach className="text-accent-400" /> ANTALYA ARAÇ ALIM</span>,
       title: 'ANTALYA\'DA ARACINIZ',
-      titleHighlight: 'EN YÜKSEK FİYATA',
+      titleHighlight: 'HIZLI NAKİT TEKLİFLE',
       subtitle: 'Antalya\'nın tüm ilçelerinde kazalı, hasarlı, pert ve hurda araç alımı. 1 saat içinde ücretsiz ekspertiz.',
     },
 
@@ -546,7 +422,6 @@ export const cities: Record<string, City> = {
         'Kumluca', 'Finike', 'Demre', 'Elmalı', 'Korkuteli',
       ],
       responseTime: '1 saat içinde',
-      localOffice: 'Muratpaşa Merkez Ofis',
     },
 
     features: [
@@ -562,8 +437,8 @@ export const cities: Record<string, City> = {
       },
       {
         icon: <FaMoneyBillWave />,
-        title: 'Antalya\'nın En İyi Fiyatı',
-        description: 'Akdeniz\'in en yüksek araç alım fiyatları.',
+        title: 'Şeffaf Teklif',
+        description: 'Teklif, aracın durumuna ve ekspertiz bulgularına dayanır.',
       },
       {
         icon: <FaTruck />,
@@ -577,38 +452,8 @@ export const cities: Record<string, City> = {
       },
       {
         icon: <FaBuilding />,
-        title: 'Muratpaşa Ofis',
-        description: 'Merkezi ofisimizden tüm şehre ulaşım.',
-      },
-    ],
-
-    testimonials: [
-      {
-        id: 1,
-        name: 'Okan S.',
-        location: 'Antalya',
-        district: 'Muratpaşa',
-        rating: 5,
-        text: 'Muratpaşa\'da kazalı aracım için harika fiyat aldım. Antalya\'nın en iyisi.',
-        service: 'Kazalı Araç',
-      },
-      {
-        id: 2,
-        name: 'Deniz P.',
-        location: 'Antalya',
-        district: 'Konyaaltı',
-        rating: 5,
-        text: 'Konyaaltı\'ndan hasarlı aracımı aldılar. Çok memnun kaldım.',
-        service: 'Hasarlı Araç',
-      },
-      {
-        id: 3,
-        name: 'Tolga M.',
-        location: 'Antalya',
-        district: 'Alanya',
-        rating: 5,
-        text: 'Alanya\'da pert aracım için en yüksek teklifi onlar verdi.',
-        service: 'Pert Araç',
+        title: 'Yerinde Ekspertiz',
+        description: 'Aracın bulunduğu yerde ücretsiz inceleme planlanır.',
       },
     ],
 

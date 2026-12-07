@@ -5,7 +5,6 @@ import HeroSection from '@/components/sections/HeroSection';
 import ServicesGrid from '@/components/sections/ServicesGrid';
 import ProcessSteps from '@/components/sections/ProcessSteps';
 import StatsSection from '@/components/sections/StatsSection';
-import TestimonialsSection from '@/components/sections/TestimonialsSection';
 import CTASection from '@/components/sections/CTASection';
 import { ctaSections } from '@/data/cta';
 import type { Metadata } from 'next';
@@ -35,7 +34,6 @@ export default function HomePage() {
         <ServicesGrid />
         <ProcessSteps />
         <CTASection data={ctaSections[0]} />
-        <TestimonialsSection />
         <CTASection data={ctaSections[1]} />
       </main>
       <Footer />

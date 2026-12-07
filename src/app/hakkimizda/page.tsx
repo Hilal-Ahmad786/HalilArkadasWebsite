@@ -5,7 +5,6 @@ import FloatingButtons from '@/components/layout/FloatingButtons';
 import HeroSection from '@/components/sections/HeroSection';
 import StatsSection from '@/components/sections/StatsSection';
 import WhyChooseUs from '@/components/sections/WhyChooseUs';
-import TestimonialsEnhanced from '@/components/sections/TestimonialsEnhanced';
 import GuaranteePromises from '@/components/sections/GuaranteePromises';
 import { FaBuilding } from 'react-icons/fa';
 
@@ -35,7 +34,7 @@ export default function AboutPage() {
                             </span>
                         </>
                     }
-                    subtitle="15 yıllık tecrübe, 5000+ mutlu müşteri ve profesyonel ekibimizle hizmetinizdeyiz."
+                    subtitle="15+ yıllık tecrübe ve profesyonel ekibimizle hizmetinizdeyiz."
                 />
                 <StatsSection />
                 <WhyChooseUs
@@ -43,7 +42,6 @@ export default function AboutPage() {
                     description="BİZİ TERCİH ETMENİZ İÇİN SEBEPLER"
                 />
                 <GuaranteePromises />
-                <TestimonialsEnhanced />
             </main>
             <Footer />
             <FloatingButtons />

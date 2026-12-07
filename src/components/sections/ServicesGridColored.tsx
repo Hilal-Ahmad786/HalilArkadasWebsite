@@ -51,7 +51,7 @@ export default function ServicesGridColored() {
             SATIN ALIYORUZ?
           </h2>
           <p className="text-lg text-secondary-600 max-w-2xl mx-auto">
-            Tüm araç türleri için en yüksek fiyat garantisi ve anında ödeme
+            Tüm araç türleri için ücretsiz ekspertiz ve noter sonrası aynı gün ödeme
           </p>
         </div>
 
@@ -93,12 +93,6 @@ export default function ServicesGridColored() {
                     <p className="text-sm text-white/90 mb-4">
                       {service.features[0].description}
                     </p>
-
-                    {/* Stat Badge */}
-                    <div className="inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm rounded-full px-4 py-2">
-                      <span className="text-lg font-black">5K+</span>
-                      <span className="text-xs">Araç Aldık</span>
-                    </div>
                   </div>
                 </div>
 

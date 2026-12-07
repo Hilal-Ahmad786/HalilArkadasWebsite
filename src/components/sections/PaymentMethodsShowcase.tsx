@@ -21,7 +21,7 @@ export default function PaymentMethodsShowcase() {
       icon: <FaCreditCard />,
       title: 'Çek ile Ödeme',
       description: 'Müşteri çeki veya banka çeki seçeneği',
-      features: ['Esnek', 'Garantili', 'Kayıtlı']
+      features: ['Esnek', 'Kayıtlı']
     }
   ];
 
@@ -62,11 +62,11 @@ export default function PaymentMethodsShowcase() {
         <div className="bg-gradient-to-r from-green-50 to-emerald-50 rounded-2xl p-8 border-2 border-green-200 text-center">
           <div className="flex items-center justify-center gap-3 mb-4">
             <FaCheckCircle className="text-3xl text-green-600" />
-            <h3 className="text-2xl font-bold text-gray-900">Ödeme Garantisi</h3>
+            <h3 className="text-2xl font-bold text-gray-900">Ödeme ve Devir</h3>
           </div>
           <p className="text-gray-700 max-w-3xl mx-auto">
             Tüm ödemeler <strong>noter işlemi sırasında veya hemen sonrasında</strong> yapılır. 
-            Paranızı almadan araç devri gerçekleşmez. <strong>%100 güvenli işlem garantisi</strong> veriyoruz.
+            Ödeme ve devir adımlarını işlemden önce birlikte netleştiriyoruz.
           </p>
         </div>
       </div>

@@ -19,7 +19,7 @@ export const processSteps: ProcessStep[] = [
     step: 3,
     icon: <FaMoneyBillWave />,
     title: 'Fiyat Teklifi',
-    description: 'En yüksek ve en adil fiyat teklifimizi alırsınız. Karar sizin.',
+    description: 'Ekspertize dayalı net teklifimizi alırsınız. Karar sizin.',
   },
   {
     step: 4,

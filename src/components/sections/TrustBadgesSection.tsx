@@ -20,13 +20,13 @@ export default function TrustBadgesSection() {
     {
       icon: <FaAward />,
       title: '15 Yıl Tecrübe',
-      description: 'Sektör lideri',
+      description: 'Alım-satım deneyimi',
       color: 'from-purple-500 to-purple-600'
     },
     {
       icon: <FaHandshake />,
-      title: 'Güvenli İşlem',
-      description: '%100 garanti',
+      title: 'Noter Üzerinden İşlem',
+      description: 'Devir noter önünde',
       color: 'from-orange-500 to-orange-600'
     },
     {
@@ -37,8 +37,8 @@ export default function TrustBadgesSection() {
     },
     {
       icon: <FaCheckCircle />,
-      title: '5000+ Müşteri',
-      description: 'Onaylanmış',
+      title: 'Ücretsiz Ekspertiz',
+      description: 'Yerinde inceleme',
       color: 'from-teal-500 to-teal-600'
     }
   ];

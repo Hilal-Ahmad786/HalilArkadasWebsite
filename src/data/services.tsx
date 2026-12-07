@@ -11,8 +11,8 @@ export const services: Service[] = [
     icon: <FaCar />,
     color: 'accent',
 
-    metaTitle: 'Kazalı Araç Alımı - En Yüksek Fiyat Garantisi | Kazalı Araç Alım Satım',
-    metaDescription: 'Kazalı aracınızı en yüksek fiyata satın alıyoruz. 30 dakikada teklif, anında nakit ödeme. Ücretsiz ekspertiz ve çekici hizmeti. Tüm Türkiye\'ye hizmet.',
+    metaTitle: 'Kazalı Araç Alımı - Ücretsiz Ekspertiz ve Teklif | Kazalı Araç Alım Satım',
+    metaDescription: 'Kazalı aracınızı satın alıyoruz. 30 dakikada teklif, anında nakit ödeme. Ücretsiz ekspertiz ve çekici hizmeti. Tüm Türkiye\'ye hizmet.',
     keywords: [
       'kazalı araç alımı',
       'kaza yapmış araç satmak',
@@ -22,10 +22,10 @@ export const services: Service[] = [
     ],
 
     hero: {
-      badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaCar className="text-accent-400" /> 81 İl'de Kazalı Araç Alım Satım "En İyi Teklif Bizde"</span>,
+      badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaCar className="text-accent-400" /> 81 İl'de Kazalı Araç Alım Satım Ücretsiz Ekspertiz</span>,
       title: 'KAZALI ARACINIZ',
-      titleHighlight: 'EN YÜKSEK FİYATA',
-      subtitle: 'Kaza yapmış aracınızı anında değerlendirip en yüksek fiyatı veriyoruz. 30 dakikada teklif alın.',
+      titleHighlight: 'HIZLI NAKİT TEKLİFLE',
+      subtitle: 'Kaza yapmış aracınızı hızlıca değerlendiriyoruz. 30 dakikada teklif alın.',
     },
 
     features: [
@@ -36,8 +36,8 @@ export const services: Service[] = [
       },
       {
         icon: <FaMoneyBillWave />,
-        title: 'En Yüksek Fiyat',
-        description: 'Kazalı araçlar için piyasanın en iyi fiyatlarını sunuyoruz.',
+        title: 'Şeffaf Teklif',
+        description: 'Teklif aracın durumuna ve ekspertiz bulgularına dayanır.',
       },
       {
         icon: <FaTruck />,
@@ -90,7 +90,7 @@ export const services: Service[] = [
     ],
 
     content: {
-      intro: 'Kaza yapmış aracınızı en karlı şekilde satmanın adresi Kazalı Araç Alım Satım! 15 yıllık tecrübemizle kazalı araç alımında Türkiye\'nin lider firmasıyız.',
+      intro: 'Kaza yapmış aracınızı satarken ücretsiz ekspertiz ve şeffaf bir teklif süreci sunuyoruz. 15+ yıllık tecrübemizle Türkiye genelinde hizmet veriyoruz.',
       details: [
         'Hafif, orta ve ağır hasarlı tüm kazalı araçları satın alıyoruz',
         'Marka, model ve yıl fark etmeksizin tüm araçlar için değerlendirme',
@@ -100,10 +100,10 @@ export const services: Service[] = [
         'Noter, tapu ve tüm resmi işlemlerin yapılması',
       ],
       whyUs: [
-        'Piyasanın en yüksek fiyatlarını sunuyoruz',
+        'Ekspertize dayalı şeffaf teklif',
         '15 yıldır sektörde güvenilir hizmet veriyoruz',
         'Şeffaf ve dürüst değerlendirme yapıyoruz',
-        'Hızlı ve sorunsuz işlem garantisi',
+        'Hızlı işlem planı',
         'Tüm Türkiye\'ye hizmet veriyoruz',
       ],
     },
@@ -122,7 +122,7 @@ export const services: Service[] = [
     color: 'accent',
 
     metaTitle: 'Hasarlı Araç Alımı - Hızlı ve Güvenli İşlem | Kazalı Araç Alım Satım',
-    metaDescription: 'Hasarlı aracınızı anında değerlendirip en yüksek fiyatı veriyoruz. Tüm hasar türleri için profesyonel hizmet. Ücretsiz çekici ve ekspertiz.',
+    metaDescription: 'Hasarlı aracınızı hızlıca değerlendiriyoruz. Tüm hasar türleri için profesyonel hizmet. Ücretsiz çekici ve ekspertiz.',
     keywords: [
       'hasarlı araç alımı',
       'hasarlı araç satmak',
@@ -132,10 +132,10 @@ export const services: Service[] = [
     ],
 
     hero: {
-      badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaWrench className="text-accent-400" /> 81 İl'de Hasarlı Araç Alım Satım "En İyi Teklif Bizde"</span>,
+      badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaWrench className="text-accent-400" /> 81 İl'de Hasarlı Araç Alım Satım Ücretsiz Ekspertiz</span>,
       title: 'HASARLI ARACINIZI',
       titleHighlight: 'NAKDE ÇEVİRİN',
-      subtitle: 'Boya, kaporta veya mekanik hasarlı aracınız için en iyi fiyatı alın. Anında değerlendirme ve ödeme.',
+      subtitle: 'Boya, kaporta veya mekanik hasarlı aracınız için teklif alın. Hızlı değerlendirme, noter sonrası aynı gün ödeme.',
     },
 
     features: [
@@ -195,7 +195,7 @@ export const services: Service[] = [
     ],
 
     content: {
-      intro: 'Hasarlı aracınızı satmak artık çok kolay! Kazalı Araç Alım Satım olarak boya, kaporta ve mekanik hasarlı tüm araçları en yüksek fiyatla satın alıyoruz.',
+      intro: 'Hasarlı aracınızı satmak artık çok kolay! Kazalı Araç Alım Satım olarak boya, kaporta ve mekanik hasarlı tüm araçları ücretsiz ekspertizle değerlendirip satın alıyoruz.',
       details: [
         'Boya ve kaporta hasarı olan araçlar',
         'Motor, şanzıman ve mekanik hasarlı araçlar',
@@ -205,7 +205,7 @@ export const services: Service[] = [
       ],
       whyUs: [
         'Hasarlı araç konusunda uzman ekip',
-        'En yüksek fiyat garantisi',
+        'Ücretsiz ekspertiz',
         'Hızlı ve güvenilir işlem',
         'Ücretsiz ekspertiz hizmeti',
         'Tüm Türkiye\'ye hizmet',
@@ -236,10 +236,10 @@ export const services: Service[] = [
     ],
 
     hero: {
-      badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaFileAlt className="text-accent-400" /> 81 İl'de Pert Araç Alım Satım "En İyi Teklif Bizde"</span>,
+      badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaFileAlt className="text-accent-400" /> 81 İl'de Pert Araç Alım Satım Ücretsiz Ekspertiz</span>,
       title: 'PERT ARACINIZ',
-      titleHighlight: 'EN YÜKSEK FİYATA',
-      subtitle: 'Pert ilanı olan aracınız için profesyonel hizmet. Tüm evrak işlemleri ve en iyi fiyat garantisi.',
+      titleHighlight: 'HIZLI NAKİT TEKLİFLE',
+      subtitle: 'Pert ilanı olan aracınız için profesyonel hizmet. Evrak sürecinde destek ve ücretsiz ekspertiz.',
     },
 
     features: [
@@ -256,7 +256,7 @@ export const services: Service[] = [
       {
         icon: <FaMoneyBillWave />,
         title: 'Yüksek Teklif',
-        description: 'Pert araçlar için en yüksek piyasa fiyatını veriyoruz.',
+        description: 'Pert araçlar için ekspertize dayalı teklif sunuyoruz.',
       },
       {
         icon: <FaFileAlt />,
@@ -305,12 +305,12 @@ export const services: Service[] = [
         'Noter pert ilanı olan araçlar',
         'Hasar sonucu pert olan tüm araçlar',
         'Pert evrakları ve işlemleri tam destek',
-        'Hurda değeri üzerinden en yüksek fiyat',
+        'Aracın durumuna dayalı hurda teklifi',
       ],
       whyUs: [
         'Pert araç konusunda 15 yıllık tecrübe',
         'Tüm yasal süreçleri yönetiyoruz',
-        'En yüksek fiyat garantisi',
+        'Ücretsiz ekspertiz',
         'Hızlı ve güvenli ödeme',
         'Profesyonel hizmet anlayışı',
       ],
@@ -330,7 +330,7 @@ export const services: Service[] = [
     color: 'accent',
 
     metaTitle: 'Hurda Araç Alımı - Çevre Dostu Geri Dönüşüm | Kazalı Araç Alım Satım',
-    metaDescription: 'Hurda aracınızı çevre dostu yöntemlerle satın alıyoruz. En yüksek hurda fiyatı, ücretsiz çekici ve hızlı işlem garantisi.',
+    metaDescription: 'Hurda aracınızı çevre dostu yöntemlerle satın alıyoruz. Ücretsiz ekspertiz, çekici desteği ve hızlı işlem.',
     keywords: [
       'hurda araç alımı',
       'hurda araç fiyatı',
@@ -340,10 +340,10 @@ export const services: Service[] = [
     ],
 
     hero: {
-      badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaRecycle className="text-accent-400" /> 81 İl'de Hurda Araç Alım Satım "En İyi Teklif Bizde"</span>,
+      badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaRecycle className="text-accent-400" /> 81 İl'de Hurda Araç Alım Satım Ücretsiz Ekspertiz</span>,
       title: 'HURDA ARACINIZ',
       titleHighlight: 'ÇEVRE DOSTU GERİ DÖNÜŞÜM',
-      subtitle: 'Eski ve kullanılamaz aracınızı çevreye zarar vermeden geri dönüştürüyoruz. En yüksek hurda fiyatı.',
+      subtitle: 'Eski ve kullanılamaz aracınızı çevreye zarar vermeden geri dönüştürüyoruz.',
     },
 
     features: [
@@ -354,8 +354,8 @@ export const services: Service[] = [
       },
       {
         icon: <FaMoneyBillWave />,
-        title: 'En Yüksek Hurda Fiyatı',
-        description: 'Piyasanın en iyi hurda fiyatlarını sunuyoruz.',
+        title: 'Şeffaf Hurda Teklifi',
+        description: 'Teklif aracın durumuna ve mevcut kayıt bilgisine dayanır.',
       },
       {
         icon: <FaTruck />,
@@ -408,7 +408,7 @@ export const services: Service[] = [
     ],
 
     content: {
-      intro: 'Eski ve kullanılamaz hale gelen aracınızı çevre dostu yöntemlerle geri dönüştürüyor ve en yüksek hurda fiyatını ödüyoruz.',
+      intro: 'Eski ve kullanılamaz hale gelen aracınızı çevre dostu yöntemlerle geri dönüştürüyor ve teklifimizi sunuyoruz.',
       details: [
         'Çalışmayan, hareket etmeyen tüm araçlar',
         'Parçaları eksik veya hasarlı araçlar',
@@ -417,7 +417,7 @@ export const services: Service[] = [
         'Yasal hurdaya çıkarma işlemleri',
       ],
       whyUs: [
-        'En yüksek hurda fiyatları',
+        'Şeffaf hurda teklifi',
         'Çevre dostu geri dönüşüm',
         'Tüm yasal işlemler tarafımızdan',
         'Aynı gün ödeme',

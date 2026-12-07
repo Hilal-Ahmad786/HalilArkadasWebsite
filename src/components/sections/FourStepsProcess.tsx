@@ -26,8 +26,8 @@ const steps = [
     icon: <FaMoneyBillWave />,
     iconBg: 'bg-orange-500',
     title: '3. Teklif Alın',
-    subtitle: 'Piyasa üstü en iyi; onaysüleç başlar',
-    description: 'Piyasa üstü en yüksek fiyat teklifini alırsınız. 30 dakika içinde en iyi onay sülecinizi başlatırız.',
+    subtitle: 'Ekspertize dayalı net teklif',
+    description: 'Ücretsiz ekspertiz sonrası net teklifinizi alırsınız. Kabul ederseniz noter ve teslim adımlarını birlikte planlarız.',
     badge: 'ANINDA',
   },
   {

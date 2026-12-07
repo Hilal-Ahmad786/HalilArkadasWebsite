@@ -41,7 +41,7 @@ export default function ServicesPage() {
                         <p className="text-center text-gray-600 text-sm md:text-base max-w-3xl mx-auto">
                             Tüm hizmetlerimizde, Türkiye&apos;nin dört bir yanında{' '}
                             hasarlı araç alan{' '}
-                            güvenilir ağımızla hızlı, şeffaf ve değerinde alım garantisi veriyoruz.
+                            ağımızla hızlı ve şeffaf bir alım süreci sunuyoruz.
                         </p>
                     </div>
                 </section>

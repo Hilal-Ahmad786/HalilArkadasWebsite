@@ -20,10 +20,10 @@ export const ctaSections: CTASection[] = [
   },
   {
     id: 'cta-2',
-    badge: <span className="flex items-center gap-2"><FaMoneyBillWave /> EN YÜKSEK FİYAT</span>,
+    badge: <span className="flex items-center gap-2"><FaMoneyBillWave /> ŞEFFAF TEKLİF</span>,
     title: 'Aracınız İçin',
-    titleHighlight: 'En İyi Teklifi Alın',
-    description: 'Piyasanın en yüksek fiyatlarını garanti ediyoruz. Anında değerlendirme ve nakit ödeme!',
+    titleHighlight: 'Net Teklifi Alın',
+    description: 'Ücretsiz ekspertiz ve noter sonrası aynı gün ödeme.',
     primaryButton: {
       text: 'Teklif Alın',
       action: 'phone',
@@ -37,7 +37,7 @@ export const ctaSections: CTASection[] = [
     id: 'cta-3',
     title: 'Hala Bekliyor musunuz?',
     titleHighlight: 'Hemen Arayın!',
-    description: 'Aracınızı en yüksek fiyata satmanın tam zamanı. 7/24 hizmetinizdeyiz.',
+    description: 'Aracınız için teklif almak çok kolay. 7/24 hizmetinizdeyiz.',
     primaryButton: {
       text: '0 552 567 71 64',
       action: 'phone',

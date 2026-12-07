@@ -56,7 +56,7 @@ export interface City {
     localOffice?: string;
   };
   features: Feature[];
-  testimonials: Testimonial[];
+  testimonials?: Testimonial[];
   faqs: FAQ[];
 }
 

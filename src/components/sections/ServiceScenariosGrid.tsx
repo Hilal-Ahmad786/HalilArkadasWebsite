@@ -50,7 +50,7 @@ const scenarios: Record<string, Scenario[]> = {
         'Ağır hasar alımı yapıyoruz',
         'Ücretsiz çekici hizmeti',
         'Tüm evrakları hallederiz',
-        'En yüksek fiyat garantisi'
+        'Ücretsiz ekspertiz'
       ]
     },
     {
@@ -138,7 +138,7 @@ const scenarios: Record<string, Scenario[]> = {
         'Pert ilanı sorun değil',
         'Özel alım yapıyoruz',
         'Tüm yasal süreç bizden',
-        'En iyi fiyat'
+        'Ekspertize dayalı teklif'
       ]
     },
     {

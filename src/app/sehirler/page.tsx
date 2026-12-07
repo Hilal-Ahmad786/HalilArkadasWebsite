@@ -4,7 +4,6 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 import FloatingButtons from '@/components/layout/FloatingButtons';
 import HeroSection from '@/components/sections/HeroSection';
-import LocalStatsShowcase from '@/components/sections/LocalStatsShowcase';
 import { getAllCities } from '@/data/cities';
 import { FaMapMarkedAlt, FaArrowRight } from 'react-icons/fa';
 
@@ -39,7 +38,6 @@ export default function CitiesPage() {
                     subtitle="Geniş hizmet ağımızla nerede olursanız olun, tek telefonla kapınızdayız."
                 />
 
-                <LocalStatsShowcase citySlug="istanbul" cityName="Türkiye Geneli" />
 
                 <section className="py-20 bg-gray-50">
                     <div className="container mx-auto px-4">

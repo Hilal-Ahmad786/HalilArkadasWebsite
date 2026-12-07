@@ -29,7 +29,7 @@ const damageTypes = {
     { id: '4', name: 'Elektrik Hasarı', examples: ['Elektronik arıza', 'Kablo problemi', 'ECU hasarı'], priceImpact: 'medium' as const, accepted: true },
   ],
   pert: [
-    { id: '1', name: 'Sigorta Pert', examples: ['Kasko total', 'Hasar %60+', 'Ekonomik total'], priceImpact: 'high' as const, accepted: true },
+    { id: '1', name: 'Sigorta Pert', examples: ['Kasko total', 'Ekonomik total'], priceImpact: 'high' as const, accepted: true },
     { id: '2', name: 'Noter Pert', examples: ['İhtiyari pert', 'Araca el konulma'], priceImpact: 'medium' as const, accepted: true },
     { id: '3', name: 'Hurda Pert', examples: ['Yaşlılık', 'Kullanım ömrü dolmuş'], priceImpact: 'high' as const, accepted: true },
   ],
@@ -119,7 +119,7 @@ export default function DamageAssessmentGuide({ serviceType }: DamageAssessmentP
               {selectedDamage === damage.id && (
                 <div className="mt-4 pt-4 border-t border-gray-100 animate-slide-up">
                   <p className="text-sm text-gray-700">
-                    <strong>Değerlendirme:</strong> Bu hasar türü için aracınızı ücretsiz ekspertizimizle değerlendiriyor ve piyasanın en yüksek fiyatını sunuyoruz.
+                    <strong>Değerlendirme:</strong> Bu hasar türü için aracınızı ücretsiz ekspertizimizle değerlendiriyor ve ekspertiz bulgularına dayalı bir teklif sunuyoruz.
                   </p>
                 </div>
               )}

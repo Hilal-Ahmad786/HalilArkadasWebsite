@@ -22,7 +22,7 @@ export default function HeroSection({
       Hasarlı Aracınızı
       <br />
       <span className="text-transparent bg-clip-text bg-gradient-to-r from-accent-400 to-accent-200">
-        En Yüksek Fiyata
+        Hızlı Nakit Teklifle
       </span>
       <br />
       Satın Alıyoruz
@@ -94,7 +94,7 @@ export default function HeroSection({
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 animate-fade-in-up delay-400">
             {[
               { icon: <FaBolt className="text-yellow-400" />, title: '30 Dakikada', subtitle: 'Hızlı Teklif' },
-              { icon: <FaMoneyBillWave className="text-green-400" />, title: 'En Yüksek', subtitle: 'Fiyat Garantisi' },
+              { icon: <FaMoneyBillWave className="text-green-400" />, title: 'Ücretsiz', subtitle: 'Ekspertiz' },
               { icon: <FaTruck className="text-blue-400" />, title: 'Ücretsiz', subtitle: 'Çekici Hizmeti' },
               { icon: <FaCheckCircle className="text-accent-400" />, title: 'Anında', subtitle: 'Nakit Ödeme' },
             ].map((feature, index) => (
@@ -109,25 +109,6 @@ export default function HeroSection({
                 <div className="text-sm text-slate-400">{feature.subtitle}</div>
               </div>
             ))}
-          </div>
-
-          {/* Bottom Trust Badge */}
-          <div className="mt-12 inline-flex items-center gap-3 px-6 py-3 rounded-full bg-white/5 border border-white/10 backdrop-blur-sm animate-fade-in-up delay-500">
-            <div className="flex -space-x-2">
-              {[1, 2, 3, 4].map((i) => (
-                <div key={i} className="w-8 h-8 rounded-full bg-slate-700 border-2 border-slate-900 flex items-center justify-center text-[10px] text-white">
-                  <FaShieldAlt />
-                </div>
-              ))}
-            </div>
-            <div className="text-left">
-              <div className="flex items-center gap-1 text-yellow-400 text-sm">
-                <FaStar /><FaStar /><FaStar /><FaStar /><FaStar />
-              </div>
-              <div className="text-xs text-slate-300">
-                <span className="font-bold text-white">5000+</span> Mutlu Müşteri
-              </div>
-            </div>
           </div>
         </div>
       </div>
