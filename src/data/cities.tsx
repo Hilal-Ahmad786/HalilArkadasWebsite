@@ -1,8 +1,9 @@
 // src/data/cities.tsx
 import { City } from './types';
+import { pageContent } from './page-content';
 import { FaCar, FaBolt, FaMoneyBillWave, FaTruck, FaFileAlt, FaBuilding, FaCity, FaLandmark, FaWater, FaMountain, FaUmbrellaBeach } from 'react-icons/fa';
 
-export const cities: Record<string, City> = {
+const baseCities: Record<string, City> = {
   'istanbul': {
     id: 'istanbul',
     slug: 'istanbul',
@@ -473,6 +474,22 @@ export const cities: Record<string, City> = {
     ],
   },
 };
+
+// Merge editorial content over the base city data (titles, descriptions, districts, FAQs).
+export const cities: Record<string, City> = Object.fromEntries(
+  Object.entries(baseCities).map(([key, city]) => {
+    const c = pageContent['sehir-' + key];
+    if (!c) return [key, city];
+    const coverage = c.districts && c.districts.length >= city.cityInfo.coverage.length ? c.districts : city.cityInfo.coverage;
+    return [key, {
+      ...city,
+      metaTitle: c.metaTitle,
+      metaDescription: c.metaDescription,
+      cityInfo: { ...city.cityInfo, coverage },
+      faqs: c.faqs.map((f) => ({ ...f, category: 'genel' })),
+    }];
+  }),
+);
 
 // Helper function to get city by slug
 export const getCityBySlug = (slug: string): City | undefined => {

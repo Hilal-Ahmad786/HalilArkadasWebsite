@@ -1,8 +1,9 @@
 // src/data/services.ts
 import { Service } from './types';
-import { FaCar, FaBolt, FaMoneyBillWave, FaTruck, FaFileAlt, FaCheckCircle, FaBuilding, FaWrench, FaPaintBrush, FaCogs, FaMoneyBill, FaClipboardList, FaBalanceScale, FaRecycle } from 'react-icons/fa';
+import { pageContent } from './page-content';
+import { FaCar, FaBolt, FaMoneyBillWave, FaTruck, FaFileAlt, FaCheckCircle, FaBuilding, FaWrench, FaPaintBrush, FaCogs, FaMoneyBill, FaClipboardList, FaBalanceScale, FaRecycle, FaFire } from 'react-icons/fa';
 
-export const services: Service[] = [
+const baseServices: Service[] = [
   {
     id: 'kazali',
     slug: 'kazali-arac-alim',
@@ -429,9 +430,109 @@ export const services: Service[] = [
     order: 4,
     published: true,
   },
+  {
+    id: 'cekme',
+    slug: 'cekme-belgeli-arac-alim',
+    title: 'Çekme Belgeli Araç Alımı',
+    shortTitle: 'Çekme Belgeli Araç',
+    icon: <FaFileAlt />,
+    color: 'accent',
+    metaTitle: 'Çekme Belgeli Araç Alımı | Kazalı Araç Alım Satım',
+    metaDescription: 'Çekme Belgeli Araç Alımı için fotoğraf gönderin; ücretsiz ekspertiz ve noter sonrası aynı gün ödeme.',
+    keywords: ['çekme belgeli araç alan yerler', 'çekme belgeli araç alım satım', 'çekme belgeli araç alımı'],
+    hero: {
+      badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaCheckCircle className="text-accent-400" /> Ücretsiz Ekspertiz</span>,
+      title: 'ÇEKME BELGELI ARAÇ ALIMI',
+      titleHighlight: 'ÖN TEKLİF',
+      subtitle: 'Fotoğrafla ön teklif alın; ücretsiz ekspertizle son bedeli netleştirelim.',
+    },
+    features: [
+      { icon: <FaCheckCircle />, title: 'Ücretsiz Ekspertiz', description: 'Aracınızı bulunduğu yerde ücretsiz inceleriz.' },
+      { icon: <FaBolt />, title: '30 Dakikada Ön Teklif', description: 'Fotoğraf ve bilgiyle ön değerlendirme paylaşırız.' },
+      { icon: <FaTruck />, title: 'Çekici Masrafı Bize Ait', description: 'Alımı gerçekleşen aracın çekici masrafını karşılarız.' },
+      { icon: <FaFileAlt />, title: 'Noter Masrafı Bize Ait', description: 'Noter satışı yapılan araçlarda noter masrafı bize aittir.' },
+      { icon: <FaMoneyBillWave />, title: 'Noter Sonrası Aynı Gün Ödeme', description: 'Devir tamamlandıktan sonra ödeme aynı gün yapılır.' },
+      { icon: <FaClipboardList />, title: 'Belge Kontrolü', description: 'Kayıt ve belge durumu işlemden önce teyit edilir.' },
+    ],
+    faqs: [],
+    content: { intro: '', details: [], whyUs: [] },
+    order: 4,
+    published: true,
+  },
+  {
+    id: 'arizali',
+    slug: 'arizali-motor-hasarli-arac-alim',
+    title: 'Arızalı ve Motor Hasarlı Araç Alımı',
+    shortTitle: 'Arızalı Araç',
+    icon: <FaWrench />,
+    color: 'accent',
+    metaTitle: 'Arızalı ve Motor Hasarlı Araç Alımı | Kazalı Araç Alım Satım',
+    metaDescription: 'Arızalı ve Motor Hasarlı Araç Alımı için fotoğraf gönderin; ücretsiz ekspertiz ve noter sonrası aynı gün ödeme.',
+    keywords: ['arızalı araç alan yerler', 'motor arızalı araç alım satım', 'arızalı araba alan yerler'],
+    hero: {
+      badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaCheckCircle className="text-accent-400" /> Ücretsiz Ekspertiz</span>,
+      title: 'ARIZALI VE MOTOR HASARLI ARAÇ ALIMI',
+      titleHighlight: 'ÖN TEKLİF',
+      subtitle: 'Fotoğrafla ön teklif alın; ücretsiz ekspertizle son bedeli netleştirelim.',
+    },
+    features: [
+      { icon: <FaCheckCircle />, title: 'Ücretsiz Ekspertiz', description: 'Aracınızı bulunduğu yerde ücretsiz inceleriz.' },
+      { icon: <FaBolt />, title: '30 Dakikada Ön Teklif', description: 'Fotoğraf ve bilgiyle ön değerlendirme paylaşırız.' },
+      { icon: <FaTruck />, title: 'Çekici Masrafı Bize Ait', description: 'Alımı gerçekleşen aracın çekici masrafını karşılarız.' },
+      { icon: <FaFileAlt />, title: 'Noter Masrafı Bize Ait', description: 'Noter satışı yapılan araçlarda noter masrafı bize aittir.' },
+      { icon: <FaMoneyBillWave />, title: 'Noter Sonrası Aynı Gün Ödeme', description: 'Devir tamamlandıktan sonra ödeme aynı gün yapılır.' },
+      { icon: <FaClipboardList />, title: 'Belge Kontrolü', description: 'Kayıt ve belge durumu işlemden önce teyit edilir.' },
+    ],
+    faqs: [],
+    content: { intro: '', details: [], whyUs: [] },
+    order: 5,
+    published: true,
+  },
+  {
+    id: 'yanik',
+    slug: 'yanik-sel-hasarli-arac-alim',
+    title: 'Yanık ve Sel Hasarlı Araç Alımı',
+    shortTitle: 'Yanık ve Sel Hasarlı',
+    icon: <FaFire />,
+    color: 'accent',
+    metaTitle: 'Yanık ve Sel Hasarlı Araç Alımı | Kazalı Araç Alım Satım',
+    metaDescription: 'Yanık ve Sel Hasarlı Araç Alımı için fotoğraf gönderin; ücretsiz ekspertiz ve noter sonrası aynı gün ödeme.',
+    keywords: ['yanık araç alan yerler', 'sel hasarlı araç satışı', 'yanmış araba alan'],
+    hero: {
+      badge: <span className="badge bg-white/10 text-white border border-white/20 backdrop-blur-md gap-2 px-4 py-2 rounded-full flex items-center"><FaCheckCircle className="text-accent-400" /> Ücretsiz Ekspertiz</span>,
+      title: 'YANIK VE SEL HASARLI ARAÇ ALIMI',
+      titleHighlight: 'ÖN TEKLİF',
+      subtitle: 'Fotoğrafla ön teklif alın; ücretsiz ekspertizle son bedeli netleştirelim.',
+    },
+    features: [
+      { icon: <FaCheckCircle />, title: 'Ücretsiz Ekspertiz', description: 'Aracınızı bulunduğu yerde ücretsiz inceleriz.' },
+      { icon: <FaBolt />, title: '30 Dakikada Ön Teklif', description: 'Fotoğraf ve bilgiyle ön değerlendirme paylaşırız.' },
+      { icon: <FaTruck />, title: 'Çekici Masrafı Bize Ait', description: 'Alımı gerçekleşen aracın çekici masrafını karşılarız.' },
+      { icon: <FaFileAlt />, title: 'Noter Masrafı Bize Ait', description: 'Noter satışı yapılan araçlarda noter masrafı bize aittir.' },
+      { icon: <FaMoneyBillWave />, title: 'Noter Sonrası Aynı Gün Ödeme', description: 'Devir tamamlandıktan sonra ödeme aynı gün yapılır.' },
+      { icon: <FaClipboardList />, title: 'Belge Kontrolü', description: 'Kayıt ve belge durumu işlemden önce teyit edilir.' },
+    ],
+    faqs: [],
+    content: { intro: '', details: [], whyUs: [] },
+    order: 6,
+    published: true,
+  },
 ];
 
 // Helper function to get service by slug
+// Merge editorial content (titles, descriptions, hero lines, FAQs) over the base data.
+export const services: Service[] = baseServices.map((svc) => {
+  const c = pageContent[svc.slug];
+  if (!c) return svc;
+  return {
+    ...svc,
+    metaTitle: c.metaTitle,
+    metaDescription: c.metaDescription,
+    hero: c.hero ? { ...svc.hero, title: c.hero.BASLIK, titleHighlight: c.hero.VURGU, subtitle: c.hero.ALTBASLIK } : svc.hero,
+    faqs: c.faqs.map((f) => ({ ...f, category: 'genel' })),
+  };
+});
+
 export const getServiceBySlug = (slug: string): Service | undefined => {
   return services.find(service => service.slug === slug);
 };

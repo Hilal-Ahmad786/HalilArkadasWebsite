@@ -26,6 +26,18 @@ export const mainNavigation: NavigationLink[] = [
         label: 'Hurda Araç Alımı',
         href: '/hurda-arac-alim',
       },
+      {
+        label: 'Çekme Belgeli Araç Alımı',
+        href: '/cekme-belgeli-arac-alim',
+      },
+      {
+        label: 'Arızalı ve Motor Hasarlı',
+        href: '/arizali-motor-hasarli-arac-alim',
+      },
+      {
+        label: 'Yanık ve Sel Hasarlı',
+        href: '/yanik-sel-hasarli-arac-alim',
+      },
     ],
   },
   {
@@ -74,6 +86,9 @@ export const footerNavigation = {
     { label: 'Hasarlı Araç Alımı', href: '/hasarli-arac-alim' },
     { label: 'Pert Araç Alımı', href: '/pert-arac-alim' },
     { label: 'Hurda Araç Alımı', href: '/hurda-arac-alim' },
+    { label: 'Çekme Belgeli Araç Alımı', href: '/cekme-belgeli-arac-alim' },
+    { label: 'Arızalı ve Motor Hasarlı', href: '/arizali-motor-hasarli-arac-alim' },
+    { label: 'Yanık ve Sel Hasarlı', href: '/yanik-sel-hasarli-arac-alim' },
   ],
   cities: [
     { label: 'İstanbul', href: '/sehirler/istanbul' },

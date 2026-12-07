@@ -11,6 +11,7 @@ import ServicesGridColored from '@/components/sections/ServicesGridColored';
 import WhyChooseUs from '@/components/sections/WhyChooseUs';
 import UrgencyBanner from '@/components/sections/UrgencyBanner';
 import GuaranteePromises from '@/components/sections/GuaranteePromises';
+import PageArticle from '@/components/sections/PageArticle';
 import FAQAccordion from '@/components/sections/FAQAccordion';
 import CTASection from '@/components/sections/CTASection';
 import { ctaSections } from '@/data/cta';
@@ -97,7 +98,7 @@ export default function CityPage({ params }: { params: { city: string } }) {
 
         {/* 9. Our Guarantees */}
         <GuaranteePromises />
-
+        <PageArticle slug={`sehir-${params.city}`} currentPath={`/sehirler/${params.city}`} />
         {/* 10. CITY-SPECIFIC: FAQ for This City */}
         <FAQAccordion
           faqs={city.faqs}

@@ -12,6 +12,7 @@ import WhyChooseUs from '@/components/sections/WhyChooseUs';
 import FourStepsProcess from '@/components/sections/FourStepsProcess';
 import PaymentMethodsShowcase from '@/components/sections/PaymentMethodsShowcase';
 import GuaranteePromises from '@/components/sections/GuaranteePromises';
+import PageArticle from '@/components/sections/PageArticle';
 import FAQAccordion from '@/components/sections/FAQAccordion';
 import CTASection from '@/components/sections/CTASection';
 import { ctaSections } from '@/data/cta';
@@ -92,7 +93,7 @@ export default function PertAracPage() {
 
         {/* 11. Our Guarantees - Reduces Objections */}
         <GuaranteePromises />
-
+        <PageArticle slug="pert-arac-alim" currentPath="/pert-arac-alim" />
         {/* 12. FAQ for This Service */}
         <FAQAccordion
           faqs={service.faqs}

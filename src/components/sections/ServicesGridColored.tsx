@@ -31,6 +31,27 @@ const serviceColors = {
     border: 'border-green-200',
     hoverBg: 'hover:bg-green-50',
   },
+  'cekme-belgeli-arac-alim': {
+    gradient: 'from-blue-500 to-blue-600',
+    bg: 'bg-blue-500',
+    text: 'text-blue-600',
+    border: 'border-blue-200',
+    hoverBg: 'hover:bg-blue-50',
+  },
+  'arizali-motor-hasarli-arac-alim': {
+    gradient: 'from-amber-500 to-amber-600',
+    bg: 'bg-amber-500',
+    text: 'text-amber-600',
+    border: 'border-amber-200',
+    hoverBg: 'hover:bg-amber-50',
+  },
+  'yanik-sel-hasarli-arac-alim': {
+    gradient: 'from-orange-500 to-orange-600',
+    bg: 'bg-orange-500',
+    text: 'text-orange-600',
+    border: 'border-orange-200',
+    hoverBg: 'hover:bg-orange-50',
+  },
 };
 
 export default function ServicesGridColored() {
@@ -56,7 +77,7 @@ export default function ServicesGridColored() {
         </div>
 
         {/* Services Grid - Colored */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6 mb-12">
           {services.map((service) => {
             const colors = serviceColors[service.slug as keyof typeof serviceColors];
 
