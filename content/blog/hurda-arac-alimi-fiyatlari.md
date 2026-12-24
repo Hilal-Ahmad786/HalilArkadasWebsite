@@ -3,6 +3,7 @@ title: "Hurda Araç Alımı Fiyatları: Teklifi Belirleyen Unsurlar"
 description: "Hurda araç alımı fiyatları için teklifi etkileyenleri öğrenin. Ücretsiz ekspertiz öncesi araç, hasar, belge ve teslim bilgilerini kontrol listesiyle hazırlayın."
 date: 2026-12-18
 category: Hurda Araç
+image: /images/blog/hurda-arac-alimi-fiyatlari-kapak.webp
 ---
 
 Hurda araç alımı fiyatları araştırırken ilk sorunuz “Bu bedel hangi araç hâli ve hangi teslim koşulları için veriliyor?” olsun. Aynı modelden söz eden iki görüşmede bile fotoğrafların tarihi, araç bütünlüğü veya masraf kapsamı farklı olabilir. Biz fotoğrafla ön değerlendirme yapıyor, ücretsiz ekspertizle son bedeli netleştiriyoruz.
@@ -28,6 +29,8 @@ Devre uygun araçta noter satışı hazırlanabilir. Resmî hurdaya ayırma yolu
 5. **Ödeme ve teslimi tamamlayın.** Noter devriyle bedel satıcıya geçer. Farklı kayıt yolundaki şartlar ayrıca teyit edilir.
 
 İşlemi tamamlanan noter satışlarında aynı gün ödeme sunuyoruz. Alımı gerçekleşen araçta gerekli çekici masrafını ve noter satışındaki noter masrafını biz karşılıyoruz. Mevcut araç borçlarını bu masraflarla aynı konu gibi değerlendirmeyin; işleme etkileri ayrıca görüşülür.
+
+![Hurda Araç Alımı Fiyatları sürecinde araç ve belge kontrolü](/images/blog/hurda-arac-alimi-fiyatlari-1.webp)
 
 ## Teklifi etkileyen unsurları kontrol listesiyle hazırlayın
 
